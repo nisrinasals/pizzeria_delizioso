@@ -1,778 +1,820 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pizzeria Delizioso — Menu</title>
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-  <div class="app-shell">
-    <!-- ========== LEFT SIDEBAR (220px) ========== -->
-    <aside class="sidebar">
-      <div class="sidebar-brand">
-        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
-          <path d="M12 2L3.5 19.5C7.2 21.4 16.8 21.4 20.5 19.5L12 2Z" fill="#3E2F23"/>
-          <path d="M4.8 18.2C8.2 19.8 15.8 19.8 19.2 18.2L12 4.5L4.8 18.2Z" fill="#F2E7D5"/>
-          <circle cx="12" cy="11" r="1.4" fill="#3E2F23"/>
-          <circle cx="9.6" cy="15.2" r="1.4" fill="#3E2F23"/>
-          <circle cx="14.4" cy="15.2" r="1.4" fill="#3E2F23"/>
-        </svg>
-        <span class="brand-name">Pizzeria Delizioso</span>
-      </div>
-
-      <nav class="sidebar-nav" aria-label="Navigasi Utama">
-        <button type="button" class="nav-item btn-default active" data-nav="menu">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/>
-            <path d="M7 2v20"/>
-            <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3v7"/>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pizzeria Delizioso — Menu</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="text/javascript">
+      (function (c, l, a, r, i, t, y) {
+        c[a] =
+          c[a] ||
+          function () {
+            (c[a].q = c[a].q || []).push(arguments);
+          };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", "100s0ydfotz");
+    </script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- ========== LEFT SIDEBAR (220px) ========== -->
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+            <path d="M12 2L3.5 19.5C7.2 21.4 16.8 21.4 20.5 19.5L12 2Z" fill="#3E2F23" />
+            <path d="M4.8 18.2C8.2 19.8 15.8 19.8 19.2 18.2L12 4.5L4.8 18.2Z" fill="#F2E7D5" />
+            <circle cx="12" cy="11" r="1.4" fill="#3E2F23" />
+            <circle cx="9.6" cy="15.2" r="1.4" fill="#3E2F23" />
+            <circle cx="14.4" cy="15.2" r="1.4" fill="#3E2F23" />
           </svg>
-          <span>Menu</span>
-        </button>
+          <span class="brand-name">Pizzeria Delizioso</span>
+        </div>
 
-        <button type="button" class="nav-item btn-default" data-nav="laporan">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-            <polyline points="14 2 14 8 20 8"/>
-            <line x1="8" y1="13" x2="16" y2="13"/>
-            <line x1="8" y1="17" x2="13" y2="17"/>
-          </svg>
-          <span>Laporan Keuangan</span>
-        </button>
-
-        <button type="button" class="nav-item btn-default" data-nav="trend">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/>
-            <polyline points="16 7 22 7 22 13"/>
-          </svg>
-          <span>Trend</span>
-        </button>
-      </nav>
-    </aside>
-
-    <!-- ========== MAIN COLUMN ========== -->
-    <div class="main-column">
-      <!-- Top Header -->
-      <header class="top-header">
-        <h1 class="page-title" id="pageTitle">Menu</h1>
-        <div class="profile-pill" aria-label="Profil pengguna Rina Sari">
-          <span>Rina Sari</span>
-          <div class="profile-avatar" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#3E2F23" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="8" r="4"/>
-              <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/>
+        <nav class="sidebar-nav" aria-label="Navigasi Utama">
+          <button type="button" class="nav-item btn-default active" data-nav="menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
+              <path d="M7 2v20" />
+              <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3v7" />
             </svg>
-          </div>
-        </div>
-      </header>
+            <span>Menu</span>
+          </button>
 
-      <main class="main-content">
-        <!-- VIEW: MENU -->
-        <section id="viewMenu">
-          <!-- Settings Bar Card -->
-          <div class="settings-card">
-            <div class="settings-info-group">
-              <button type="button" class="settings-gear-btn btn-default" id="btnOpenTaxModal" title="Ubah Pajak & Service Fee" aria-label="Ubah Pajak dan Service Fee">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="3"/>
-                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
-                </svg>
-              </button>
-              <span class="settings-metric">Pajak <strong id="displayTax">10%</strong></span>
-              <span class="settings-metric">Service Fee <strong id="displayService">5%</strong></span>
-            </div>
+          <button type="button" class="nav-item btn-default" data-nav="laporan">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="8" y1="13" x2="16" y2="13" />
+              <line x1="8" y1="17" x2="13" y2="17" />
+            </svg>
+            <span>Laporan Keuangan</span>
+          </button>
 
-            <button type="button" class="btn-kelola btn-stroke" id="btnOpenPredikatModal">Kelola Predikat</button>
-          </div>
+          <button type="button" class="nav-item btn-default" data-nav="trend">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+              <polyline points="16 7 22 7 22 13" />
+            </svg>
+            <span>Trend</span>
+          </button>
+        </nav>
+      </aside>
 
-          <!-- Primary Tabs -->
-          <div class="mode-tabs" role="tablist">
-            <button type="button" class="mode-tab btn-stroke active" data-mode="paket" role="tab" aria-selected="true">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 2L3 20l9-3 9 3L12 2z"/>
-                <circle cx="12" cy="11" r="1.2" fill="currentColor"/>
-                <circle cx="10" cy="15" r="1.2" fill="currentColor"/>
+      <!-- ========== MAIN COLUMN ========== -->
+      <div class="main-column">
+        <!-- Top Header -->
+        <header class="top-header">
+          <h1 class="page-title" id="pageTitle">Menu</h1>
+          <div class="profile-pill" aria-label="Profil pengguna Rina Sari">
+            <span>Rina Sari</span>
+            <div class="profile-avatar" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#3E2F23" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6" />
               </svg>
-              <span>Pizza Paket</span>
-            </button>
-
-            <button type="button" class="mode-tab btn-stroke" data-mode="custom" role="tab" aria-selected="false">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/>
-                <line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/>
-                <line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/>
-                <line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/>
-              </svg>
-              <span>Custom Pizza</span>
-            </button>
-          </div>
-
-          <!-- Custom Pizza Sub-tabs -->
-          <div class="sub-tabs hidden" id="subTabs" role="tablist">
-            <button type="button" class="sub-tab btn-stroke active" data-sub="size">Size</button>
-            <button type="button" class="sub-tab btn-stroke" data-sub="adonan">Adonan</button>
-            <button type="button" class="sub-tab btn-stroke" data-sub="crust">Crust</button>
-            <button type="button" class="sub-tab btn-stroke" data-sub="saus">Saus</button>
-            <button type="button" class="sub-tab btn-stroke" data-sub="keju">Keju</button>
-            <button type="button" class="sub-tab btn-stroke" data-sub="protein">Topping Protein</button>
-            <button type="button" class="sub-tab btn-stroke" data-sub="sayuran">Topping Sayuran</button>
-          </div>
-
-          <!-- Toolbar -->
-          <div class="toolbar-row">
-            <div class="toolbar-left">
-              <span class="toolbar-title" id="toolbarTitle">Semua Pizza Paket</span>
-              <span class="toolbar-count" id="toolbarCount">&middot; 20 menu</span>
             </div>
+          </div>
+        </header>
 
-            <div class="toolbar-right">
-              <div class="search-box">
-                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
-                </svg>
-                <input type="text" id="searchInput" class="search-input" placeholder="Cari menu..." aria-label="Cari menu" />
-                <button type="button" id="searchClear" class="search-clear hidden" aria-label="Hapus pencarian">&times;</button>
+        <main class="main-content">
+          <!-- VIEW: MENU -->
+          <section id="viewMenu">
+            <!-- Settings Bar Card -->
+            <div class="settings-card">
+              <div class="settings-info-group">
+                <button type="button" class="settings-gear-btn btn-default" id="btnOpenTaxModal" title="Ubah Pajak & Service Fee" aria-label="Ubah Pajak dan Service Fee">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="3" />
+                    <path
+                      d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"
+                    />
+                  </svg>
+                </button>
+                <span class="settings-metric">Pajak <strong id="displayTax">10%</strong></span>
+                <span class="settings-metric">Service Fee <strong id="displayService">5%</strong></span>
               </div>
 
-              <button type="button" class="btn-filter btn-stroke" id="btnOpenFilterModal" title="Filter" aria-label="Filter">
+              <button type="button" class="btn-kelola btn-stroke" id="btnOpenPredikatModal">Kelola Predikat</button>
+            </div>
+
+            <!-- Primary Tabs -->
+            <div class="mode-tabs" role="tablist">
+              <button type="button" class="mode-tab btn-stroke active" data-mode="paket" role="tab" aria-selected="true">
                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/>
-                  <line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/>
-                  <line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/>
-                  <line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/>
+                  <path d="M12 2L3 20l9-3 9 3L12 2z" />
+                  <circle cx="12" cy="11" r="1.2" fill="currentColor" />
+                  <circle cx="10" cy="15" r="1.2" fill="currentColor" />
                 </svg>
-                <span class="filter-dot"></span>
+                <span>Pizza Paket</span>
               </button>
 
-              <button type="button" class="btn-add btn-green" id="btnOpenAddModal">
-                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                  <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+              <button type="button" class="mode-tab btn-stroke" data-mode="custom" role="tab" aria-selected="false">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="4" y1="21" x2="4" y2="14" />
+                  <line x1="4" y1="10" x2="4" y2="3" />
+                  <line x1="12" y1="21" x2="12" y2="12" />
+                  <line x1="12" y1="8" x2="12" y2="3" />
+                  <line x1="20" y1="21" x2="20" y2="16" />
+                  <line x1="20" y1="12" x2="20" y2="3" />
+                  <line x1="1" y1="14" x2="7" y2="14" />
+                  <line x1="9" y1="8" x2="15" y2="8" />
+                  <line x1="17" y1="16" x2="23" y2="16" />
                 </svg>
-                <span id="btnAddLabel">Tambah Menu</span>
+                <span>Custom Pizza</span>
               </button>
             </div>
-          </div>
 
-          <!-- Data Table Card -->
-          <div class="table-card">
-            <div class="table-scroll">
-              <table>
-                <thead>
-                  <tr>
-                    <th class="col-no">NO</th>
-                    <th id="colNameHeader">MENU</th>
-                    <th class="col-predikat">PREDIKAT</th>
-                    <th class="col-harga">HARGA</th>
-                    <th class="col-aksi">AKSI</th>
-                  </tr>
-                </thead>
-                <tbody id="tableBody"></tbody>
-              </table>
+            <!-- Custom Pizza Sub-tabs -->
+            <div class="sub-tabs hidden" id="subTabs" role="tablist">
+              <button type="button" class="sub-tab btn-stroke active" data-sub="size">Size</button>
+              <button type="button" class="sub-tab btn-stroke" data-sub="adonan">Adonan</button>
+              <button type="button" class="sub-tab btn-stroke" data-sub="crust">Crust</button>
+              <button type="button" class="sub-tab btn-stroke" data-sub="saus">Saus</button>
+              <button type="button" class="sub-tab btn-stroke" data-sub="keju">Keju</button>
+              <button type="button" class="sub-tab btn-stroke" data-sub="protein">Topping Protein</button>
+              <button type="button" class="sub-tab btn-stroke" data-sub="sayuran">Topping Sayuran</button>
             </div>
 
-            <div class="table-footer">
-              <span id="paginationText">Menampilkan 1–10 dari 20</span>
-              <div class="pagination-btns">
-                <button type="button" class="btn-page btn-stroke" id="btnPrevPage" aria-label="Sebelumnya">
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="15 18 9 12 15 6"/>
+            <!-- Toolbar -->
+            <div class="toolbar-row">
+              <div class="toolbar-left">
+                <span class="toolbar-title" id="toolbarTitle">Semua Pizza Paket</span>
+                <span class="toolbar-count" id="toolbarCount">&middot; 20 menu</span>
+              </div>
+
+              <div class="toolbar-right">
+                <div class="search-box">
+                  <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
                   </svg>
+                  <input type="text" id="searchInput" class="search-input" placeholder="Cari menu..." aria-label="Cari menu" />
+                  <button type="button" id="searchClear" class="search-clear hidden" aria-label="Hapus pencarian">&times;</button>
+                </div>
+
+                <button type="button" class="btn-filter btn-stroke" id="btnOpenFilterModal" title="Filter" aria-label="Filter">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="4" y1="21" x2="4" y2="14" />
+                    <line x1="4" y1="10" x2="4" y2="3" />
+                    <line x1="12" y1="21" x2="12" y2="12" />
+                    <line x1="12" y1="8" x2="12" y2="3" />
+                    <line x1="20" y1="21" x2="20" y2="16" />
+                    <line x1="20" y1="12" x2="20" y2="3" />
+                    <line x1="1" y1="14" x2="7" y2="14" />
+                    <line x1="9" y1="8" x2="15" y2="8" />
+                    <line x1="17" y1="16" x2="23" y2="16" />
+                  </svg>
+                  <span class="filter-dot"></span>
                 </button>
-                <button type="button" class="btn-page btn-stroke" id="btnNextPage" aria-label="Berikutnya">
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                    <polyline points="9 18 15 12 9 6"/>
+
+                <button type="button" class="btn-add btn-green" id="btnOpenAddModal">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="5" x2="12" y2="19" />
+                    <line x1="5" y1="12" x2="19" y2="12" />
                   </svg>
-                </button>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- VIEW: LAPORAN KEUANGAN -->
-        <section id="viewLaporan" class="hidden">
-          <!-- Top KPI Row -->
-          <div class="lk-kpi-grid">
-            <div class="lk-kpi-card">
-              <div class="lk-kpi-label">TOTAL PENJUALAN</div>
-              <div class="lk-kpi-value" id="lkSalesValue">342 Order</div>
-              <div class="lk-kpi-badge">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
-                  <polyline points="17 6 23 6 23 12"/>
-                </svg>
-                <span id="lkSalesBadge">+26 order vs minggu lalu</span>
-              </div>
-            </div>
-
-            <div class="lk-kpi-card">
-              <div class="lk-kpi-label">TOTAL KEUNTUNGAN</div>
-              <div class="lk-kpi-value" id="lkProfitValue">Rp28.500.000</div>
-              <div class="lk-kpi-badge">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
-                  <polyline points="17 6 23 6 23 12"/>
-                </svg>
-                <span id="lkProfitBadge">+12,5% vs minggu lalu</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Main Chart Card -->
-          <div class="lk-chart-card">
-            <div class="lk-toolbar">
-              <div class="lk-period-tabs" role="tablist" aria-label="Pilih Periode Laporan">
-                <button type="button" class="lk-period-btn btn-stroke active" data-lk-period="mingguan">Mingguan</button>
-                <button type="button" class="lk-period-btn btn-stroke" data-lk-period="bulanan">Bulanan</button>
-                <button type="button" class="lk-period-btn btn-stroke" data-lk-period="tahunan">Tahunan</button>
-                <button type="button" class="lk-period-btn btn-stroke" data-lk-period="kustom">Kustom</button>
-              </div>
-
-              <!-- Custom Date Range Selector (visible only for Kustom) -->
-              <div class="lk-date-section hidden" id="lkDateSection">
-                <div class="lk-date-box" id="lkDateBox">
-                  <span class="lk-date-label">Mulai:</span>
-                  <div class="lk-date-input-wrap" data-dtp-target="start">
-                    <input type="text" id="lkStartDateText" class="lk-date-text" readonly value="11/01/2026" aria-label="Tanggal Mulai" />
-                    <button type="button" class="lk-cal-btn" aria-label="Buka kalender tanggal mulai">
-                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
-                      </svg>
-                    </button>
-                  </div>
-
-                  <span class="lk-date-label">s/d:</span>
-                  <div class="lk-date-input-wrap" data-dtp-target="end">
-                    <input type="text" id="lkEndDateText" class="lk-date-text" readonly value="11/14/2026" aria-label="Tanggal Akhir" />
-                    <button type="button" class="lk-cal-btn" aria-label="Buka kalender tanggal akhir">
-                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
-                      </svg>
-                    </button>
-                  </div>
-                </div>
-
-                <div class="lk-date-error hidden" id="lkDateError" role="alert"></div>
-
-                <!-- Custom Interactive Date Picker Popover -->
-                <div class="dtp-popover hidden" id="dtpPopover" role="dialog" aria-label="Pilih Tanggal">
-                  <div class="dtp-header">
-                    <button type="button" class="dtp-nav-btn btn-stroke" id="dtpPrevMonth" aria-label="Bulan sebelumnya">
-                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-                    </button>
-                    <span class="dtp-month-label" id="dtpMonthLabel">November 2026</span>
-                    <button type="button" class="dtp-nav-btn btn-stroke" id="dtpNextMonth" aria-label="Bulan berikutnya">
-                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-                    </button>
-                  </div>
-                  <div class="dtp-weekdays">
-                    <span>Sn</span><span>Sl</span><span>Rb</span><span>Km</span><span>Jm</span><span>Sb</span><span>Mg</span>
-                  </div>
-                  <div class="dtp-grid" id="dtpGrid"></div>
-                  <div class="dtp-footer">
-                    <span class="dtp-selected-text" id="dtpSelectedText">Mulai: 01 Nov 2026</span>
-                    <button type="button" class="dtp-apply-btn" id="dtpApplyBtn">Pilih</button>
-                  </div>
-                </div>
-              </div>
-
-              <button type="button" class="lk-compare-btn btn-stroke" id="lkCompareBtn" aria-pressed="false">
-                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="16 3 21 8 16 13"/><line x1="21" y1="8" x2="7" y2="8"/>
-                  <polyline points="8 21 3 16 8 11"/><line x1="3" y1="16" x2="17" y2="16"/>
-                </svg>
-                <span>Bandingkan Periode</span>
-              </button>
-            </div>
-
-            <div class="lk-divider"></div>
-
-            <div class="lk-legend">
-              <div class="lk-legend-item">
-                <span class="lk-dot-primary"></span>
-                <span id="lkLegendPrimary">Periode Utama: Mingguan (Sen–Min)</span>
-              </div>
-              <div class="lk-legend-item hidden" id="lkLegendCompareWrap">
-                <span class="lk-dot-compare"></span>
-                <span id="lkLegendCompare">Periode Pembanding: 09–15 Nov 2026</span>
-              </div>
-            </div>
-
-            <div class="lk-chart-wrap" id="lkChartWrap">
-              <svg class="lk-chart-svg" id="lkChartSvg" viewBox="0 0 900 310" preserveAspectRatio="xMidYMid meet" aria-label="Grafik Keuntungan"></svg>
-              <div class="lk-tooltip hidden" id="lkTooltip"></div>
-            </div>
-          </div>
-        </section>
-
-        <!-- VIEW: TREND -->
-        <section id="viewTrend" class="hidden">
-          <!-- Period Switcher -->
-          <div class="tr-top-bar" style="flex-direction:column;align-items:flex-end;gap:10px;">
-            <div style="display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap;width:100%;">
-              <!-- Custom Date Range Selector (visible only for Kustom) -->
-              <div class="lk-date-section hidden" id="trDateSection" style="margin:0;align-items:flex-end;">
-                <div class="lk-date-box" id="trDateBox">
-                  <span class="lk-date-label">Mulai:</span>
-                  <div class="lk-date-input-wrap" data-tr-dtp-target="start">
-                    <input type="text" id="trStartDateText" class="lk-date-text" readonly value="11/01/2026" aria-label="Tanggal Mulai Trend" />
-                    <button type="button" class="lk-cal-btn" aria-label="Buka kalender tanggal mulai trend">
-                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
-                      </svg>
-                    </button>
-                  </div>
-
-                  <span class="lk-date-label">s/d:</span>
-                  <div class="lk-date-input-wrap" data-tr-dtp-target="end">
-                    <input type="text" id="trEndDateText" class="lk-date-text" readonly value="11/14/2026" aria-label="Tanggal Akhir Trend" />
-                    <button type="button" class="lk-cal-btn" aria-label="Buka kalender tanggal akhir trend">
-                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
-                      </svg>
-                    </button>
-                  </div>
-                </div>
-
-                <div class="lk-date-error hidden" id="trDateError" role="alert"></div>
-
-                <!-- Trend Custom Interactive Date Picker Popover -->
-                <div class="dtp-popover hidden" id="trDtpPopover" style="left:auto;right:0;transform:none;" role="dialog" aria-label="Pilih Tanggal Trend">
-                  <div class="dtp-header">
-                    <button type="button" class="dtp-nav-btn btn-stroke" id="trDtpPrevMonth" aria-label="Bulan sebelumnya">
-                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-                    </button>
-                    <span class="dtp-month-label" id="trDtpMonthLabel">November 2026</span>
-                    <button type="button" class="dtp-nav-btn btn-stroke" id="trDtpNextMonth" aria-label="Bulan berikutnya">
-                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-                    </button>
-                  </div>
-                  <div class="dtp-weekdays">
-                    <span>Sn</span><span>Sl</span><span>Rb</span><span>Km</span><span>Jm</span><span>Sb</span><span>Mg</span>
-                  </div>
-                  <div class="dtp-grid" id="trDtpGrid"></div>
-                  <div class="dtp-footer">
-                    <span class="dtp-selected-text" id="trDtpSelectedText">Mulai: 01 Nov 2026</span>
-                    <button type="button" class="dtp-apply-btn" id="trDtpApplyBtn">Pilih</button>
-                  </div>
-                </div>
-              </div>
-
-              <div class="tr-period-group" role="tablist" aria-label="Pilih Periode Trend">
-                <button type="button" class="tr-period-btn btn-default active" data-tr-period="mingguan">Mingguan</button>
-                <button type="button" class="tr-period-btn btn-default" data-tr-period="bulanan">Bulanan</button>
-                <button type="button" class="tr-period-btn btn-default" data-tr-period="tahunan">Tahunan</button>
-                <button type="button" class="tr-period-btn btn-default" data-tr-period="kustom">Kustom</button>
-              </div>
-            </div>
-          </div>
-
-          <!-- CARD 1: Ranking Makanan Paket -->
-          <div class="tr-card">
-            <div class="tr-card-header">
-              <div>
-                <h2 class="tr-card-title">Ranking Makanan Paket</h2>
-                <p class="tr-card-sub" id="trPaketSub">Distribusi porsi penjualan paket pizza di restoran.</p>
-              </div>
-              <div class="tr-header-controls">
-                <div class="tr-seg-group" role="tablist" aria-label="Urutan Makanan Paket">
-                  <button type="button" class="tr-seg-btn active" data-tr-paket-sort="best">Paling Laris</button>
-                  <button type="button" class="tr-seg-btn" data-tr-paket-sort="worst">Kurang Laris</button>
-                </div>
-              </div>
-            </div>
-
-            <div class="tr-split-grid">
-              <div class="tr-donut-panel" id="trPaketDonutWrap">
-                <svg class="tr-donut-svg" id="trPaketDonutSvg" viewBox="0 0 200 200" aria-label="Grafik donat makanan paket"></svg>
-                <div class="tr-donut-center">
-                  <span class="tr-donut-label">TOTAL PAKET</span>
-                  <span class="tr-donut-total" id="trPaketTotal">618</span>
-                  <span class="tr-donut-unit">Porsi</span>
-                </div>
-                <div class="lk-tooltip hidden" id="trPaketTooltip"></div>
-              </div>
-              <div class="tr-rank-list" id="trPaketList"></div>
-            </div>
-
-            <div class="tr-expand-row">
-              <button type="button" class="tr-expand-btn" id="trPaketExpandBtn">Lihat selengkapnya &rarr;</button>
-            </div>
-          </div>
-
-          <!-- CARD 2: Ranking Jenis Topping -->
-          <div class="tr-card">
-            <div class="tr-card-header">
-              <div>
-                <h2 class="tr-card-title">Ranking Jenis Topping</h2>
-                <p class="tr-card-sub" id="trToppingSub">Topping protein dan sayuran paling laris vs kurang laris.</p>
-              </div>
-              <div class="tr-header-controls">
-                <div class="tr-seg-group" role="tablist" aria-label="Filter Kategori Topping">
-                  <button type="button" class="tr-seg-btn active" data-tr-top-cat="semua">Semua</button>
-                  <button type="button" class="tr-seg-btn" data-tr-top-cat="protein">Protein</button>
-                  <button type="button" class="tr-seg-btn" data-tr-top-cat="sayuran">Sayuran</button>
-                </div>
-                <div class="tr-seg-group" role="tablist" aria-label="Urutan Topping">
-                  <button type="button" class="tr-seg-btn active" data-tr-top-sort="best">Paling Laris</button>
-                  <button type="button" class="tr-seg-btn" data-tr-top-sort="worst">Kurang Laris</button>
-                </div>
-              </div>
-            </div>
-
-            <div class="tr-split-grid">
-              <div class="tr-donut-panel" id="trToppingDonutWrap">
-                <svg class="tr-donut-svg" id="trToppingDonutSvg" viewBox="0 0 200 200" aria-label="Grafik donat jenis topping"></svg>
-                <div class="tr-donut-center">
-                  <span class="tr-donut-label">TOTAL TOPPING</span>
-                  <span class="tr-donut-total" id="trToppingTotal">750</span>
-                  <span class="tr-donut-unit">Porsi</span>
-                </div>
-                <div class="lk-tooltip hidden" id="trToppingTooltip"></div>
-              </div>
-              <div class="tr-rank-list" id="trToppingList"></div>
-            </div>
-
-            <div class="tr-expand-row">
-              <button type="button" class="tr-expand-btn" id="trToppingExpandBtn">Lihat selengkapnya &rarr;</button>
-            </div>
-          </div>
-
-          <!-- CARD 3: Trend & Komparasi Menu -->
-          <div class="tr-card">
-            <div class="tr-card-header">
-              <div>
-                <h2 class="tr-card-title">Trend &amp; Komparasi Menu</h2>
-                <p class="tr-card-sub" id="trCompareSub">Lihat tren penjualan per menu atau bandingkan 2 menu pada timeline yang sama.</p>
-              </div>
-              <div class="tr-header-controls">
-                <div class="tr-seg-group" role="tablist" aria-label="Mode Komparasi Menu">
-                  <button type="button" class="tr-seg-btn active" data-tr-mode="single">Trend per Menu</button>
-                  <button type="button" class="tr-seg-btn" data-tr-mode="compare2">Bandingkan 2 Menu</button>
-                </div>
-                <button type="button" class="tr-timeline-toggle btn-stroke" id="trCompareTimelineBtn" aria-pressed="false">
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <polyline points="16 3 21 8 16 13"/><line x1="21" y1="8" x2="7" y2="8"/>
-                    <polyline points="8 21 3 16 8 11"/><line x1="3" y1="16" x2="17" y2="16"/>
-                  </svg>
-                  <span>Bandingkan Timeline</span>
+                  <span id="btnAddLabel">Tambah Menu</span>
                 </button>
               </div>
             </div>
 
-            <div class="tr-filter-box">
-              <div class="tr-select-group">
-                <label class="tr-select-label" for="trMenuAInput" id="trMenuALabel">PILIH MENU UTAMA (A)</label>
-                <div class="tr-combo" id="trMenuACombo">
-                  <div class="tr-select-wrap">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-                    <input type="text" id="trMenuAInput" class="tr-combo-input" placeholder="Cari atau pilih menu..." autocomplete="off" role="combobox" aria-expanded="false" aria-controls="trMenuAList" />
-                    <span class="tr-combo-chevron" aria-hidden="true">
-                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-                    </span>
-                  </div>
-                  <div class="tr-combo-list hidden" id="trMenuAList" role="listbox"></div>
+            <!-- Data Table Card -->
+            <div class="table-card">
+              <div class="table-scroll">
+                <table>
+                  <thead>
+                    <tr>
+                      <th class="col-no">NO</th>
+                      <th id="colNameHeader">MENU</th>
+                      <th class="col-predikat">PREDIKAT</th>
+                      <th class="col-harga">HARGA</th>
+                      <th class="col-aksi">AKSI</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tableBody"></tbody>
+                </table>
+              </div>
+
+              <div class="table-footer">
+                <span id="paginationText">Menampilkan 1–10 dari 20</span>
+                <div class="pagination-btns">
+                  <button type="button" class="btn-page btn-stroke" id="btnPrevPage" aria-label="Sebelumnya">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="15 18 9 12 15 6" />
+                    </svg>
+                  </button>
+                  <button type="button" class="btn-page btn-stroke" id="btnNextPage" aria-label="Berikutnya">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="9 18 15 12 9 6" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- VIEW: LAPORAN KEUANGAN -->
+          <section id="viewLaporan" class="hidden">
+            <!-- Top KPI Row -->
+            <div class="lk-kpi-grid">
+              <div class="lk-kpi-card">
+                <div class="lk-kpi-label">TOTAL PENJUALAN</div>
+                <div class="lk-kpi-value" id="lkSalesValue">342 Order</div>
+                <div class="lk-kpi-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+                    <polyline points="17 6 23 6 23 12" />
+                  </svg>
+                  <span id="lkSalesBadge">+26 order vs minggu lalu</span>
                 </div>
               </div>
 
-              <div class="tr-select-group hidden" id="trMenuBGroup">
-                <label class="tr-select-label" for="trMenuBInput">MENU PEMBANDING (B)</label>
-                <div class="tr-combo" id="trMenuBCombo">
-                  <div class="tr-select-wrap">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-                    <input type="text" id="trMenuBInput" class="tr-combo-input" placeholder="Cari atau pilih menu pembanding..." autocomplete="off" role="combobox" aria-expanded="false" aria-controls="trMenuBList" />
-                    <span class="tr-combo-chevron" aria-hidden="true">
-                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-                    </span>
-                  </div>
-                  <div class="tr-combo-list hidden" id="trMenuBList" role="listbox"></div>
+              <div class="lk-kpi-card">
+                <div class="lk-kpi-label">TOTAL KEUNTUNGAN</div>
+                <div class="lk-kpi-value" id="lkProfitValue">Rp28.500.000</div>
+                <div class="lk-kpi-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+                    <polyline points="17 6 23 6 23 12" />
+                  </svg>
+                  <span id="lkProfitBadge">+12,5% vs minggu lalu</span>
                 </div>
               </div>
             </div>
 
-            <div class="tr-legend" id="trLineLegend"></div>
+            <!-- Main Chart Card -->
+            <div class="lk-chart-card">
+              <div class="lk-toolbar">
+                <div class="lk-period-tabs" role="tablist" aria-label="Pilih Periode Laporan">
+                  <button type="button" class="lk-period-btn btn-stroke active" data-lk-period="mingguan">Mingguan</button>
+                  <button type="button" class="lk-period-btn btn-stroke" data-lk-period="bulanan">Bulanan</button>
+                  <button type="button" class="lk-period-btn btn-stroke" data-lk-period="tahunan">Tahunan</button>
+                  <button type="button" class="lk-period-btn btn-stroke" data-lk-period="kustom">Kustom</button>
+                </div>
 
-            <div class="tr-chart-wrap" id="trChartWrap">
-              <svg class="tr-chart-svg" id="trChartSvg" viewBox="0 0 900 260" preserveAspectRatio="xMidYMid meet" aria-label="Grafik Trend Penjualan Menu"></svg>
-              <div class="lk-tooltip hidden" id="trLineTooltip"></div>
+                <!-- Custom Date Range Selector (visible only for Kustom) -->
+                <div class="lk-date-section hidden" id="lkDateSection">
+                  <div class="lk-date-box" id="lkDateBox">
+                    <span class="lk-date-label">Mulai:</span>
+                    <div class="lk-date-input-wrap" data-dtp-target="start">
+                      <input type="text" id="lkStartDateText" class="lk-date-text" readonly value="11/01/2026" aria-label="Tanggal Mulai" />
+                      <button type="button" class="lk-cal-btn" aria-label="Buka kalender tanggal mulai">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                          <line x1="16" y1="2" x2="16" y2="6" />
+                          <line x1="8" y1="2" x2="8" y2="6" />
+                          <line x1="3" y1="10" x2="21" y2="10" />
+                        </svg>
+                      </button>
+                    </div>
+
+                    <span class="lk-date-label">s/d:</span>
+                    <div class="lk-date-input-wrap" data-dtp-target="end">
+                      <input type="text" id="lkEndDateText" class="lk-date-text" readonly value="11/14/2026" aria-label="Tanggal Akhir" />
+                      <button type="button" class="lk-cal-btn" aria-label="Buka kalender tanggal akhir">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                          <line x1="16" y1="2" x2="16" y2="6" />
+                          <line x1="8" y1="2" x2="8" y2="6" />
+                          <line x1="3" y1="10" x2="21" y2="10" />
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="lk-date-error hidden" id="lkDateError" role="alert"></div>
+
+                  <!-- Custom Interactive Date Picker Popover -->
+                  <div class="dtp-popover hidden" id="dtpPopover" role="dialog" aria-label="Pilih Tanggal">
+                    <div class="dtp-header">
+                      <button type="button" class="dtp-nav-btn btn-stroke" id="dtpPrevMonth" aria-label="Bulan sebelumnya">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6" /></svg>
+                      </button>
+                      <span class="dtp-month-label" id="dtpMonthLabel">November 2026</span>
+                      <button type="button" class="dtp-nav-btn btn-stroke" id="dtpNextMonth" aria-label="Bulan berikutnya">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                      </button>
+                    </div>
+                    <div class="dtp-weekdays"><span>Sn</span><span>Sl</span><span>Rb</span><span>Km</span><span>Jm</span><span>Sb</span><span>Mg</span></div>
+                    <div class="dtp-grid" id="dtpGrid"></div>
+                    <div class="dtp-footer">
+                      <span class="dtp-selected-text" id="dtpSelectedText">Mulai: 01 Nov 2026</span>
+                      <button type="button" class="dtp-apply-btn" id="dtpApplyBtn">Pilih</button>
+                    </div>
+                  </div>
+                </div>
+
+                <button type="button" class="lk-compare-btn btn-stroke" id="lkCompareBtn" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="16 3 21 8 16 13" />
+                    <line x1="21" y1="8" x2="7" y2="8" />
+                    <polyline points="8 21 3 16 8 11" />
+                    <line x1="3" y1="16" x2="17" y2="16" />
+                  </svg>
+                  <span>Bandingkan Periode</span>
+                </button>
+              </div>
+
+              <div class="lk-divider"></div>
+
+              <div class="lk-legend">
+                <div class="lk-legend-item">
+                  <span class="lk-dot-primary"></span>
+                  <span id="lkLegendPrimary">Periode Utama: Mingguan (Sen–Min)</span>
+                </div>
+                <div class="lk-legend-item hidden" id="lkLegendCompareWrap">
+                  <span class="lk-dot-compare"></span>
+                  <span id="lkLegendCompare">Periode Pembanding: 09–15 Nov 2026</span>
+                </div>
+              </div>
+
+              <div class="lk-chart-wrap" id="lkChartWrap">
+                <svg class="lk-chart-svg" id="lkChartSvg" viewBox="0 0 900 310" preserveAspectRatio="xMidYMid meet" aria-label="Grafik Keuntungan"></svg>
+                <div class="lk-tooltip hidden" id="lkTooltip"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- VIEW: TREND -->
+          <section id="viewTrend" class="hidden">
+            <!-- Period Switcher -->
+            <div class="tr-top-bar" style="flex-direction: column; align-items: flex-end; gap: 10px">
+              <div style="display: flex; align-items: center; justify-content: flex-end; gap: 10px; flex-wrap: wrap; width: 100%">
+                <!-- Custom Date Range Selector (visible only for Kustom) -->
+                <div class="lk-date-section hidden" id="trDateSection" style="margin: 0; align-items: flex-end">
+                  <div class="lk-date-box" id="trDateBox">
+                    <span class="lk-date-label">Mulai:</span>
+                    <div class="lk-date-input-wrap" data-tr-dtp-target="start">
+                      <input type="text" id="trStartDateText" class="lk-date-text" readonly value="11/01/2026" aria-label="Tanggal Mulai Trend" />
+                      <button type="button" class="lk-cal-btn" aria-label="Buka kalender tanggal mulai trend">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                          <line x1="16" y1="2" x2="16" y2="6" />
+                          <line x1="8" y1="2" x2="8" y2="6" />
+                          <line x1="3" y1="10" x2="21" y2="10" />
+                        </svg>
+                      </button>
+                    </div>
+
+                    <span class="lk-date-label">s/d:</span>
+                    <div class="lk-date-input-wrap" data-tr-dtp-target="end">
+                      <input type="text" id="trEndDateText" class="lk-date-text" readonly value="11/14/2026" aria-label="Tanggal Akhir Trend" />
+                      <button type="button" class="lk-cal-btn" aria-label="Buka kalender tanggal akhir trend">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                          <line x1="16" y1="2" x2="16" y2="6" />
+                          <line x1="8" y1="2" x2="8" y2="6" />
+                          <line x1="3" y1="10" x2="21" y2="10" />
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="lk-date-error hidden" id="trDateError" role="alert"></div>
+
+                  <!-- Trend Custom Interactive Date Picker Popover -->
+                  <div class="dtp-popover hidden" id="trDtpPopover" style="left: auto; right: 0; transform: none" role="dialog" aria-label="Pilih Tanggal Trend">
+                    <div class="dtp-header">
+                      <button type="button" class="dtp-nav-btn btn-stroke" id="trDtpPrevMonth" aria-label="Bulan sebelumnya">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6" /></svg>
+                      </button>
+                      <span class="dtp-month-label" id="trDtpMonthLabel">November 2026</span>
+                      <button type="button" class="dtp-nav-btn btn-stroke" id="trDtpNextMonth" aria-label="Bulan berikutnya">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6" /></svg>
+                      </button>
+                    </div>
+                    <div class="dtp-weekdays"><span>Sn</span><span>Sl</span><span>Rb</span><span>Km</span><span>Jm</span><span>Sb</span><span>Mg</span></div>
+                    <div class="dtp-grid" id="trDtpGrid"></div>
+                    <div class="dtp-footer">
+                      <span class="dtp-selected-text" id="trDtpSelectedText">Mulai: 01 Nov 2026</span>
+                      <button type="button" class="dtp-apply-btn" id="trDtpApplyBtn">Pilih</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="tr-period-group" role="tablist" aria-label="Pilih Periode Trend">
+                  <button type="button" class="tr-period-btn btn-default active" data-tr-period="mingguan">Mingguan</button>
+                  <button type="button" class="tr-period-btn btn-default" data-tr-period="bulanan">Bulanan</button>
+                  <button type="button" class="tr-period-btn btn-default" data-tr-period="tahunan">Tahunan</button>
+                  <button type="button" class="tr-period-btn btn-default" data-tr-period="kustom">Kustom</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- CARD 1: Ranking Makanan Paket -->
+            <div class="tr-card">
+              <div class="tr-card-header">
+                <div>
+                  <h2 class="tr-card-title">Ranking Makanan Paket</h2>
+                  <p class="tr-card-sub" id="trPaketSub">Distribusi porsi penjualan paket pizza di restoran.</p>
+                </div>
+                <div class="tr-header-controls">
+                  <div class="tr-seg-group" role="tablist" aria-label="Urutan Makanan Paket">
+                    <button type="button" class="tr-seg-btn active" data-tr-paket-sort="best">Paling Laris</button>
+                    <button type="button" class="tr-seg-btn" data-tr-paket-sort="worst">Kurang Laris</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tr-split-grid">
+                <div class="tr-donut-panel" id="trPaketDonutWrap">
+                  <svg class="tr-donut-svg" id="trPaketDonutSvg" viewBox="0 0 200 200" aria-label="Grafik donat makanan paket"></svg>
+                  <div class="tr-donut-center">
+                    <span class="tr-donut-label">TOTAL PAKET</span>
+                    <span class="tr-donut-total" id="trPaketTotal">618</span>
+                    <span class="tr-donut-unit">Porsi</span>
+                  </div>
+                  <div class="lk-tooltip hidden" id="trPaketTooltip"></div>
+                </div>
+                <div class="tr-rank-list" id="trPaketList"></div>
+              </div>
+
+              <div class="tr-expand-row">
+                <button type="button" class="tr-expand-btn" id="trPaketExpandBtn">Lihat selengkapnya &rarr;</button>
+              </div>
+            </div>
+
+            <!-- CARD 2: Ranking Jenis Topping -->
+            <div class="tr-card">
+              <div class="tr-card-header">
+                <div>
+                  <h2 class="tr-card-title">Ranking Jenis Topping</h2>
+                  <p class="tr-card-sub" id="trToppingSub">Topping protein dan sayuran paling laris vs kurang laris.</p>
+                </div>
+                <div class="tr-header-controls">
+                  <div class="tr-seg-group" role="tablist" aria-label="Filter Kategori Topping">
+                    <button type="button" class="tr-seg-btn active" data-tr-top-cat="semua">Semua</button>
+                    <button type="button" class="tr-seg-btn" data-tr-top-cat="protein">Protein</button>
+                    <button type="button" class="tr-seg-btn" data-tr-top-cat="sayuran">Sayuran</button>
+                  </div>
+                  <div class="tr-seg-group" role="tablist" aria-label="Urutan Topping">
+                    <button type="button" class="tr-seg-btn active" data-tr-top-sort="best">Paling Laris</button>
+                    <button type="button" class="tr-seg-btn" data-tr-top-sort="worst">Kurang Laris</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tr-split-grid">
+                <div class="tr-donut-panel" id="trToppingDonutWrap">
+                  <svg class="tr-donut-svg" id="trToppingDonutSvg" viewBox="0 0 200 200" aria-label="Grafik donat jenis topping"></svg>
+                  <div class="tr-donut-center">
+                    <span class="tr-donut-label">TOTAL TOPPING</span>
+                    <span class="tr-donut-total" id="trToppingTotal">750</span>
+                    <span class="tr-donut-unit">Porsi</span>
+                  </div>
+                  <div class="lk-tooltip hidden" id="trToppingTooltip"></div>
+                </div>
+                <div class="tr-rank-list" id="trToppingList"></div>
+              </div>
+
+              <div class="tr-expand-row">
+                <button type="button" class="tr-expand-btn" id="trToppingExpandBtn">Lihat selengkapnya &rarr;</button>
+              </div>
+            </div>
+
+            <!-- CARD 3: Trend & Komparasi Menu -->
+            <div class="tr-card">
+              <div class="tr-card-header">
+                <div>
+                  <h2 class="tr-card-title">Trend &amp; Komparasi Menu</h2>
+                  <p class="tr-card-sub" id="trCompareSub">Lihat tren penjualan per menu atau bandingkan 2 menu pada timeline yang sama.</p>
+                </div>
+                <div class="tr-header-controls">
+                  <div class="tr-seg-group" role="tablist" aria-label="Mode Komparasi Menu">
+                    <button type="button" class="tr-seg-btn active" data-tr-mode="single">Trend per Menu</button>
+                    <button type="button" class="tr-seg-btn" data-tr-mode="compare2">Bandingkan 2 Menu</button>
+                  </div>
+                  <button type="button" class="tr-timeline-toggle btn-stroke" id="trCompareTimelineBtn" aria-pressed="false">
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="16 3 21 8 16 13" />
+                      <line x1="21" y1="8" x2="7" y2="8" />
+                      <polyline points="8 21 3 16 8 11" />
+                      <line x1="3" y1="16" x2="17" y2="16" />
+                    </svg>
+                    <span>Bandingkan Timeline</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="tr-filter-box">
+                <div class="tr-select-group">
+                  <label class="tr-select-label" for="trMenuAInput" id="trMenuALabel">PILIH MENU UTAMA (A)</label>
+                  <div class="tr-combo" id="trMenuACombo">
+                    <div class="tr-select-wrap">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8" />
+                        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                      </svg>
+                      <input type="text" id="trMenuAInput" class="tr-combo-input" placeholder="Cari atau pilih menu..." autocomplete="off" role="combobox" aria-expanded="false" aria-controls="trMenuAList" />
+                      <span class="tr-combo-chevron" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9" /></svg>
+                      </span>
+                    </div>
+                    <div class="tr-combo-list hidden" id="trMenuAList" role="listbox"></div>
+                  </div>
+                </div>
+
+                <div class="tr-select-group hidden" id="trMenuBGroup">
+                  <label class="tr-select-label" for="trMenuBInput">MENU PEMBANDING (B)</label>
+                  <div class="tr-combo" id="trMenuBCombo">
+                    <div class="tr-select-wrap">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8" />
+                        <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                      </svg>
+                      <input type="text" id="trMenuBInput" class="tr-combo-input" placeholder="Cari atau pilih menu pembanding..." autocomplete="off" role="combobox" aria-expanded="false" aria-controls="trMenuBList" />
+                      <span class="tr-combo-chevron" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9" /></svg>
+                      </span>
+                    </div>
+                    <div class="tr-combo-list hidden" id="trMenuBList" role="listbox"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="tr-legend" id="trLineLegend"></div>
+
+              <div class="tr-chart-wrap" id="trChartWrap">
+                <svg class="tr-chart-svg" id="trChartSvg" viewBox="0 0 900 260" preserveAspectRatio="xMidYMid meet" aria-label="Grafik Trend Penjualan Menu"></svg>
+                <div class="lk-tooltip hidden" id="trLineTooltip"></div>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <!-- ========== MODAL 1: PENGATURAN PAJAK & SERVICE FEE ========== -->
+    <div class="modal-backdrop" id="taxModal">
+      <div class="modal-box modal-sm" role="dialog" aria-modal="true" aria-labelledby="taxModalTitle">
+        <div class="modal-header">
+          <h3 class="modal-title" id="taxModalTitle">Pengaturan Pajak &amp; Service Fee</h3>
+          <button type="button" class="modal-close btn-stroke" data-close="taxModal" aria-label="Tutup">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="tax-row">
+            <label class="form-label" for="inputTaxPct" style="font-size: 13.5px; color: #3e2f23">Pajak</label>
+            <div class="tax-input-wrap">
+              <input type="number" id="inputTaxPct" class="form-input" min="0" max="100" value="10" />
+              <span style="font-size: 13.5px; color: #6e5f52">%</span>
             </div>
           </div>
-        </section>
-      </main>
-    </div>
-  </div>
-
-  <!-- ========== MODAL 1: PENGATURAN PAJAK & SERVICE FEE ========== -->
-  <div class="modal-backdrop" id="taxModal">
-    <div class="modal-box modal-sm" role="dialog" aria-modal="true" aria-labelledby="taxModalTitle">
-      <div class="modal-header">
-        <h3 class="modal-title" id="taxModalTitle">Pengaturan Pajak &amp; Service Fee</h3>
-        <button type="button" class="modal-close btn-stroke" data-close="taxModal" aria-label="Tutup">&times;</button>
-      </div>
-      <div class="modal-body">
-        <div class="tax-row">
-          <label class="form-label" for="inputTaxPct" style="font-size:13.5px;color:#3E2F23;">Pajak</label>
-          <div class="tax-input-wrap">
-            <input type="number" id="inputTaxPct" class="form-input" min="0" max="100" value="10" />
-            <span style="font-size:13.5px;color:#6E5F52;">%</span>
-          </div>
-        </div>
-        <div class="tax-row">
-          <label class="form-label" for="inputServicePct" style="font-size:13.5px;color:#3E2F23;">Service Fee</label>
-          <div class="tax-input-wrap">
-            <input type="number" id="inputServicePct" class="form-input" min="0" max="100" value="5" />
-            <span style="font-size:13.5px;color:#6E5F52;">%</span>
-          </div>
-        </div>
-      </div>
-      <div class="modal-footer">
-        <div class="modal-footer-right">
-          <button type="button" class="modal-btn btn-stroke" data-close="taxModal">Batal</button>
-          <button type="button" class="modal-btn btn-green" id="btnSaveTax">Simpan</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ========== MODAL 2: KELOLA PREDIKAT ========== -->
-  <div class="modal-backdrop" id="predikatModal">
-    <div class="modal-box modal-sm" role="dialog" aria-modal="true" aria-labelledby="predikatModalTitle">
-      <div class="modal-header">
-        <h3 class="modal-title" id="predikatModalTitle">Kelola Predikat</h3>
-        <button type="button" class="modal-close btn-stroke" data-close="predikatModal" aria-label="Tutup">&times;</button>
-      </div>
-      <div class="modal-body">
-        <div class="predikat-search-row">
-          <input type="text" id="inputPredikatSearch" class="form-input" placeholder="Cari predikat..." />
-          <button type="button" class="btn-green btn-icon-sm" id="btnAddPredikat" style="width:36px;height:36px;border-radius:8px;" title="Tambah Predikat">+</button>
-        </div>
-        <div class="predikat-list" id="predikatManagerList"></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ========== MODAL 2B: TAMBAH / EDIT PREDIKAT ========== -->
-  <div class="modal-backdrop" id="predikatFormModal" style="z-index: 70;">
-    <div class="modal-box modal-sm" role="dialog" aria-modal="true" aria-labelledby="predikatFormTitle">
-      <div class="modal-header">
-        <h3 class="modal-title" id="predikatFormTitle">Tambah Predikat</h3>
-        <button type="button" class="modal-close btn-stroke" data-close="predikatFormModal" aria-label="Tutup">&times;</button>
-      </div>
-      <div class="modal-body">
-        <div class="form-group">
-          <label class="form-label" for="predikatFormInput">Nama Predikat</label>
-          <input type="text" id="predikatFormInput" class="form-input" placeholder="Contoh: Best Seller" autocomplete="off" />
-          <div id="predikatFormError" class="form-error hidden" role="alert"></div>
-          <span class="form-helper">Ditampilkan sebagai badge pada daftar dan detail menu.</span>
-        </div>
-        <div class="badge-preview-box">
-          <span class="badge-preview-label">Pratinjau Badge</span>
-          <span class="predikat-badge" id="predikatFormPreview">NAMA PREDIKAT</span>
-        </div>
-      </div>
-      <div class="modal-footer">
-        <div class="modal-footer-right">
-          <button type="button" class="modal-btn btn-stroke" data-close="predikatFormModal">Batal</button>
-          <button type="button" class="modal-btn btn-brown" id="btnPredikatFormSave">Tambah Predikat</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ========== MODAL 3: FILTER ========== -->
-  <div class="modal-backdrop" id="filterModal">
-    <div class="modal-box modal-sm" role="dialog" aria-modal="true" aria-labelledby="filterModalTitle">
-      <div class="modal-header">
-        <h3 class="modal-title" id="filterModalTitle">Filter Pizza Paket</h3>
-        <button type="button" class="modal-close btn-stroke" data-close="filterModal" aria-label="Tutup">&times;</button>
-      </div>
-      <div class="modal-body">
-        <div class="form-group">
-          <label class="form-label" for="filterPredikatSelect">Predikat</label>
-          <select id="filterPredikatSelect" class="form-select"></select>
-        </div>
-        <div class="form-group">
-          <label class="form-label">Rentang Harga (Rp)</label>
-          <div style="display:flex;align-items:center;gap:8px;">
-            <input type="number" id="filterMinPrice" class="form-input" min="0" step="5000" placeholder="Rp0" />
-            <span style="color:#7F7265;">–</span>
-            <input type="number" id="filterMaxPrice" class="form-input" min="0" step="5000" placeholder="Rp150000" />
-          </div>
-          <div id="filterPriceError" class="form-error hidden" role="alert"></div>
-        </div>
-      </div>
-      <div class="modal-footer">
-        <div class="modal-footer-left">
-          <button type="button" class="modal-btn btn-stroke" id="btnResetFilter">Reset Filter</button>
-        </div>
-        <div class="modal-footer-right">
-          <button type="button" class="modal-btn btn-green" id="btnApplyFilter">Terapkan</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ========== MODAL 4 & 5: PIZZA PAKET (TAMBAH / DETAIL MENU) ========== -->
-  <div class="modal-backdrop" id="paketModal">
-    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="paketModalTitle">
-      <div class="modal-header">
-        <h3 class="modal-title" id="paketModalTitle">Tambah Menu</h3>
-        <button type="button" class="modal-close btn-stroke" data-close="paketModal" aria-label="Tutup">&times;</button>
-      </div>
-      <div class="modal-body">
-        <div class="form-group">
-          <label class="form-label">Foto Menu</label>
-          <div class="photo-upload-row">
-            <div class="photo-preview-box" id="paketPhotoPreview"></div>
-            <div class="photo-upload-meta">
-              <button type="button" class="btn-stroke modal-btn" style="height:32px;padding:0 12px;font-size:12.5px;" id="btnPaketUpload">
-                <span id="paketUploadLabel">Unggah Foto</span>
-              </button>
-              <input type="file" id="paketPhotoInput" accept="image/*" class="hidden" />
-              <span class="photo-hint" id="paketPhotoHint">Format JPG atau PNG, maks. 2 MB</span>
-              <div id="paketPhotoError" class="form-error hidden" role="alert"></div>
+          <div class="tax-row">
+            <label class="form-label" for="inputServicePct" style="font-size: 13.5px; color: #3e2f23">Service Fee</label>
+            <div class="tax-input-wrap">
+              <input type="number" id="inputServicePct" class="form-input" min="0" max="100" value="5" />
+              <span style="font-size: 13.5px; color: #6e5f52">%</span>
             </div>
           </div>
         </div>
-        <div class="form-group">
-          <label class="form-label" for="paketName">Nama Menu</label>
-          <input type="text" id="paketName" class="form-input" placeholder="Contoh: Pizza Margherita" />
-          <div id="paketNameError" class="form-error hidden" role="alert"></div>
-        </div>
-        <div class="form-group">
-          <label class="form-label" for="paketDesc">Deskripsi</label>
-          <textarea id="paketDesc" class="form-textarea" rows="2" placeholder="Jelaskan bahan, rasa, dan keunikan pizza..."></textarea>
-          <div id="paketDescError" class="form-error hidden" role="alert"></div>
-        </div>
-        <div class="form-row-2">
-          <div class="form-group">
-            <label class="form-label" for="paketPrice">Harga (Rp)</label>
-            <input type="number" id="paketPrice" class="form-input" min="0" step="1000" placeholder="75000" />
-            <div id="paketPriceError" class="form-error hidden" role="alert"></div>
+        <div class="modal-footer">
+          <div class="modal-footer-right">
+            <button type="button" class="modal-btn btn-stroke" data-close="taxModal">Batal</button>
+            <button type="button" class="modal-btn btn-green" id="btnSaveTax">Simpan</button>
           </div>
-          <div class="form-group">
-            <label class="form-label" for="paketKcal">Kalori (kkal / porsi)</label>
-            <input type="number" id="paketKcal" class="form-input" min="0" placeholder="794" />
-            <div id="paketKcalError" class="form-error hidden" role="alert"></div>
-          </div>
-        </div>
-        <div class="form-group">
-          <label class="form-label" for="paketPredikat">Predikat</label>
-          <select id="paketPredikat" class="form-select"></select>
-        </div>
-      </div>
-      <div class="modal-footer">
-        <div class="modal-footer-left" id="paketFooterLeft">
-          <button type="button" class="modal-btn btn-stroke hidden" id="btnPaketDelete">Hapus</button>
-          <button type="button" class="modal-btn btn-stroke hidden" id="btnPaketEditToggle">Edit</button>
-        </div>
-        <div class="modal-footer-right">
-          <button type="button" class="modal-btn btn-stroke" id="btnPaketCancel" data-close="paketModal">Batal</button>
-          <button type="button" class="modal-btn btn-green" id="btnPaketSave">Simpan</button>
         </div>
       </div>
     </div>
-  </div>
 
-  <!-- ========== MODAL 6 & 7: CUSTOM PIZZA (TAMBAH / DETAIL OPSI) ========== -->
-  <div class="modal-backdrop" id="customModal">
-    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="customModalTitle">
-      <div class="modal-header">
-        <h3 class="modal-title" id="customModalTitle">Tambah Opsi Custom Pizza</h3>
-        <button type="button" class="modal-close btn-stroke" data-close="customModal" aria-label="Tutup">&times;</button>
+    <!-- ========== MODAL 2: KELOLA PREDIKAT ========== -->
+    <div class="modal-backdrop" id="predikatModal">
+      <div class="modal-box modal-sm" role="dialog" aria-modal="true" aria-labelledby="predikatModalTitle">
+        <div class="modal-header">
+          <h3 class="modal-title" id="predikatModalTitle">Kelola Predikat</h3>
+          <button type="button" class="modal-close btn-stroke" data-close="predikatModal" aria-label="Tutup">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="predikat-search-row">
+            <input type="text" id="inputPredikatSearch" class="form-input" placeholder="Cari predikat..." />
+            <button type="button" class="btn-green btn-icon-sm" id="btnAddPredikat" style="width: 36px; height: 36px; border-radius: 8px" title="Tambah Predikat">+</button>
+          </div>
+          <div class="predikat-list" id="predikatManagerList"></div>
+        </div>
       </div>
-      <div class="modal-body">
-        <div class="form-group">
-          <label class="form-label">Foto Opsi</label>
-          <div class="photo-upload-row">
-            <div class="photo-preview-box" id="customPhotoPreview"></div>
-            <div class="photo-upload-meta">
-              <button type="button" class="btn-stroke modal-btn" style="height:32px;padding:0 12px;font-size:12.5px;" id="btnCustomUpload">
-                <span id="customUploadLabel">Unggah Foto</span>
-              </button>
-              <input type="file" id="customPhotoInput" accept="image/*" class="hidden" />
-              <span class="photo-hint" id="customPhotoHint">Format JPG atau PNG, maks. 2 MB</span>
+    </div>
+
+    <!-- ========== MODAL 2B: TAMBAH / EDIT PREDIKAT ========== -->
+    <div class="modal-backdrop" id="predikatFormModal" style="z-index: 70">
+      <div class="modal-box modal-sm" role="dialog" aria-modal="true" aria-labelledby="predikatFormTitle">
+        <div class="modal-header">
+          <h3 class="modal-title" id="predikatFormTitle">Tambah Predikat</h3>
+          <button type="button" class="modal-close btn-stroke" data-close="predikatFormModal" aria-label="Tutup">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label" for="predikatFormInput">Nama Predikat</label>
+            <input type="text" id="predikatFormInput" class="form-input" placeholder="Contoh: Best Seller" autocomplete="off" />
+            <div id="predikatFormError" class="form-error hidden" role="alert"></div>
+            <span class="form-helper">Ditampilkan sebagai badge pada daftar dan detail menu.</span>
+          </div>
+          <div class="badge-preview-box">
+            <span class="badge-preview-label">Pratinjau Badge</span>
+            <span class="predikat-badge" id="predikatFormPreview">NAMA PREDIKAT</span>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <div class="modal-footer-right">
+            <button type="button" class="modal-btn btn-stroke" data-close="predikatFormModal">Batal</button>
+            <button type="button" class="modal-btn btn-brown" id="btnPredikatFormSave">Tambah Predikat</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== MODAL 3: FILTER ========== -->
+    <div class="modal-backdrop" id="filterModal">
+      <div class="modal-box modal-sm" role="dialog" aria-modal="true" aria-labelledby="filterModalTitle">
+        <div class="modal-header">
+          <h3 class="modal-title" id="filterModalTitle">Filter Pizza Paket</h3>
+          <button type="button" class="modal-close btn-stroke" data-close="filterModal" aria-label="Tutup">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label" for="filterPredikatSelect">Predikat</label>
+            <select id="filterPredikatSelect" class="form-select"></select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Rentang Harga (Rp)</label>
+            <div style="display: flex; align-items: center; gap: 8px">
+              <input type="number" id="filterMinPrice" class="form-input" min="0" step="5000" placeholder="Rp0" />
+              <span style="color: #7f7265">–</span>
+              <input type="number" id="filterMaxPrice" class="form-input" min="0" step="5000" placeholder="Rp150000" />
+            </div>
+            <div id="filterPriceError" class="form-error hidden" role="alert"></div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <div class="modal-footer-left">
+            <button type="button" class="modal-btn btn-stroke" id="btnResetFilter">Reset Filter</button>
+          </div>
+          <div class="modal-footer-right">
+            <button type="button" class="modal-btn btn-green" id="btnApplyFilter">Terapkan</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== MODAL 4 & 5: PIZZA PAKET (TAMBAH / DETAIL MENU) ========== -->
+    <div class="modal-backdrop" id="paketModal">
+      <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="paketModalTitle">
+        <div class="modal-header">
+          <h3 class="modal-title" id="paketModalTitle">Tambah Menu</h3>
+          <button type="button" class="modal-close btn-stroke" data-close="paketModal" aria-label="Tutup">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label">Foto Menu</label>
+            <div class="photo-upload-row">
+              <div class="photo-preview-box" id="paketPhotoPreview"></div>
+              <div class="photo-upload-meta">
+                <button type="button" class="btn-stroke modal-btn" style="height: 32px; padding: 0 12px; font-size: 12.5px" id="btnPaketUpload">
+                  <span id="paketUploadLabel">Unggah Foto</span>
+                </button>
+                <input type="file" id="paketPhotoInput" accept="image/*" class="hidden" />
+                <span class="photo-hint" id="paketPhotoHint">Format JPG atau PNG, maks. 2 MB</span>
+                <div id="paketPhotoError" class="form-error hidden" role="alert"></div>
+              </div>
             </div>
           </div>
-        </div>
-        <div class="form-group" id="customCategoryGroup">
-          <label class="form-label" for="customCategorySelect">Kategori</label>
-          <select id="customCategorySelect" class="form-select">
-            <option value="size">Size</option>
-            <option value="adonan">Adonan</option>
-            <option value="crust">Crust</option>
-            <option value="saus">Saus</option>
-            <option value="keju">Keju</option>
-            <option value="protein">Topping Protein</option>
-            <option value="sayuran">Topping Sayuran</option>
-          </select>
-        </div>
-        <div class="form-row-2">
           <div class="form-group">
-            <label class="form-label" for="customName">Nama</label>
-            <input type="text" id="customName" class="form-input" placeholder="Contoh: Cheese Stuffed" />
+            <label class="form-label" for="paketName">Nama Menu</label>
+            <input type="text" id="paketName" class="form-input" placeholder="Contoh: Pizza Margherita" />
+            <div id="paketNameError" class="form-error hidden" role="alert"></div>
           </div>
           <div class="form-group">
-            <label class="form-label" for="customPredikat">Predikat</label>
-            <select id="customPredikat" class="form-select"></select>
+            <label class="form-label" for="paketDesc">Deskripsi</label>
+            <textarea id="paketDesc" class="form-textarea" rows="2" placeholder="Jelaskan bahan, rasa, dan keunikan pizza..."></textarea>
+            <div id="paketDescError" class="form-error hidden" role="alert"></div>
           </div>
-        </div>
-        <div class="form-row-2">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-label" for="paketPrice">Harga (Rp)</label>
+              <input type="number" id="paketPrice" class="form-input" min="0" step="1000" placeholder="75000" />
+              <div id="paketPriceError" class="form-error hidden" role="alert"></div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="paketKcal">Kalori (kkal / porsi)</label>
+              <input type="number" id="paketKcal" class="form-input" min="0" placeholder="794" />
+              <div id="paketKcalError" class="form-error hidden" role="alert"></div>
+            </div>
+          </div>
           <div class="form-group">
-            <label class="form-label" for="customPrice">Harga (Rp)</label>
-            <input type="number" id="customPrice" class="form-input" min="0" step="1000" placeholder="10000" />
-          </div>
-          <div class="form-group">
-            <label class="form-label" for="customKcal">Kalori (kkal / porsi)</label>
-            <input type="number" id="customKcal" class="form-input" min="0" placeholder="240" />
+            <label class="form-label" for="paketPredikat">Predikat</label>
+            <select id="paketPredikat" class="form-select"></select>
           </div>
         </div>
-        <div class="form-group">
-          <label class="form-label" for="customDesc">Deskripsi</label>
-          <textarea id="customDesc" class="form-textarea" rows="2" placeholder="Jelaskan ciri khas, tekstur, atau rasa opsi..."></textarea>
-        </div>
-      </div>
-      <div class="modal-footer">
-        <div class="modal-footer-left">
-          <button type="button" class="modal-btn btn-stroke hidden" id="btnCustomDelete">Hapus</button>
-          <button type="button" class="modal-btn btn-stroke hidden" id="btnCustomEditToggle">Edit</button>
-        </div>
-        <div class="modal-footer-right">
-          <button type="button" class="modal-btn btn-stroke" id="btnCustomCancel" data-close="customModal">Batal</button>
-          <button type="button" class="modal-btn btn-green" id="btnCustomSave">Simpan</button>
+        <div class="modal-footer">
+          <div class="modal-footer-left" id="paketFooterLeft">
+            <button type="button" class="modal-btn btn-stroke hidden" id="btnPaketDelete">Hapus</button>
+            <button type="button" class="modal-btn btn-stroke hidden" id="btnPaketEditToggle">Edit</button>
+          </div>
+          <div class="modal-footer-right">
+            <button type="button" class="modal-btn btn-stroke" id="btnPaketCancel" data-close="paketModal">Batal</button>
+            <button type="button" class="modal-btn btn-green" id="btnPaketSave">Simpan</button>
+          </div>
         </div>
       </div>
     </div>
-  </div>
 
-  <!-- ========== MODAL 8: KONFIRMASI HAPUS ========== -->
-  <div class="modal-backdrop" id="confirmDeleteModal" style="z-index: 80;">
-    <div class="modal-box modal-sm" role="alertdialog" aria-modal="true" aria-labelledby="confirmDeleteTitle">
-      <div class="modal-header">
-        <h3 class="modal-title" id="confirmDeleteTitle">Konfirmasi Hapus</h3>
-        <button type="button" class="modal-close btn-stroke" data-close="confirmDeleteModal" aria-label="Tutup">&times;</button>
-      </div>
-      <div class="modal-body">
-        <p id="confirmDeleteMessage" style="font-size:13.5px;color:#3E2F23;line-height:1.5;">
-          Apakah Anda yakin ingin menghapus item ini?
-        </p>
-        <p style="font-size:12px;color:#7F7265;">
-          Tindakan ini tidak dapat dibatalkan.
-        </p>
-      </div>
-      <div class="modal-footer">
-        <div class="modal-footer-right">
-          <button type="button" class="modal-btn btn-stroke" data-close="confirmDeleteModal">Batal</button>
-          <button type="button" class="modal-btn btn-danger" id="btnConfirmDelete">Hapus</button>
+    <!-- ========== MODAL 6 & 7: CUSTOM PIZZA (TAMBAH / DETAIL OPSI) ========== -->
+    <div class="modal-backdrop" id="customModal">
+      <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="customModalTitle">
+        <div class="modal-header">
+          <h3 class="modal-title" id="customModalTitle">Tambah Opsi Custom Pizza</h3>
+          <button type="button" class="modal-close btn-stroke" data-close="customModal" aria-label="Tutup">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="form-group">
+            <label class="form-label">Foto Opsi</label>
+            <div class="photo-upload-row">
+              <div class="photo-preview-box" id="customPhotoPreview"></div>
+              <div class="photo-upload-meta">
+                <button type="button" class="btn-stroke modal-btn" style="height: 32px; padding: 0 12px; font-size: 12.5px" id="btnCustomUpload">
+                  <span id="customUploadLabel">Unggah Foto</span>
+                </button>
+                <input type="file" id="customPhotoInput" accept="image/*" class="hidden" />
+                <span class="photo-hint" id="customPhotoHint">Format JPG atau PNG, maks. 2 MB</span>
+              </div>
+            </div>
+          </div>
+          <div class="form-group" id="customCategoryGroup">
+            <label class="form-label" for="customCategorySelect">Kategori</label>
+            <select id="customCategorySelect" class="form-select">
+              <option value="size">Size</option>
+              <option value="adonan">Adonan</option>
+              <option value="crust">Crust</option>
+              <option value="saus">Saus</option>
+              <option value="keju">Keju</option>
+              <option value="protein">Topping Protein</option>
+              <option value="sayuran">Topping Sayuran</option>
+            </select>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-label" for="customName">Nama</label>
+              <input type="text" id="customName" class="form-input" placeholder="Contoh: Cheese Stuffed" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="customPredikat">Predikat</label>
+              <select id="customPredikat" class="form-select"></select>
+            </div>
+          </div>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-label" for="customPrice">Harga (Rp)</label>
+              <input type="number" id="customPrice" class="form-input" min="0" step="1000" placeholder="10000" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="customKcal">Kalori (kkal / porsi)</label>
+              <input type="number" id="customKcal" class="form-input" min="0" placeholder="240" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="customDesc">Deskripsi</label>
+            <textarea id="customDesc" class="form-textarea" rows="2" placeholder="Jelaskan ciri khas, tekstur, atau rasa opsi..."></textarea>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <div class="modal-footer-left">
+            <button type="button" class="modal-btn btn-stroke hidden" id="btnCustomDelete">Hapus</button>
+            <button type="button" class="modal-btn btn-stroke hidden" id="btnCustomEditToggle">Edit</button>
+          </div>
+          <div class="modal-footer-right">
+            <button type="button" class="modal-btn btn-stroke" id="btnCustomCancel" data-close="customModal">Batal</button>
+            <button type="button" class="modal-btn btn-green" id="btnCustomSave">Simpan</button>
+          </div>
         </div>
       </div>
     </div>
-  </div>
 
-  <!-- Toast -->
-  <div class="toast" id="toast"></div>
+    <!-- ========== MODAL 8: KONFIRMASI HAPUS ========== -->
+    <div class="modal-backdrop" id="confirmDeleteModal" style="z-index: 80">
+      <div class="modal-box modal-sm" role="alertdialog" aria-modal="true" aria-labelledby="confirmDeleteTitle">
+        <div class="modal-header">
+          <h3 class="modal-title" id="confirmDeleteTitle">Konfirmasi Hapus</h3>
+          <button type="button" class="modal-close btn-stroke" data-close="confirmDeleteModal" aria-label="Tutup">&times;</button>
+        </div>
+        <div class="modal-body">
+          <p id="confirmDeleteMessage" style="font-size: 13.5px; color: #3e2f23; line-height: 1.5">Apakah Anda yakin ingin menghapus item ini?</p>
+          <p style="font-size: 12px; color: #7f7265">Tindakan ini tidak dapat dibatalkan.</p>
+        </div>
+        <div class="modal-footer">
+          <div class="modal-footer-right">
+            <button type="button" class="modal-btn btn-stroke" data-close="confirmDeleteModal">Batal</button>
+            <button type="button" class="modal-btn btn-danger" id="btnConfirmDelete">Hapus</button>
+          </div>
+        </div>
+      </div>
+    </div>
 
-  <script src="js/script.js"></script>
-<script src="js/assets.js"></script>
-</body>
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <script src="js/script.js"></script>
+    <script src="js/assets.js"></script>
+  </body>
 </html>
